@@ -74,4 +74,32 @@ public class Flugzeug
     {
         System.out.println("Flugzeug: " + modell + " - " + sitzplaetze + " - " + langstrecke);
     }
+    
+    public String getHersteller()
+    {
+        int pos;
+        
+        pos = modell.indexOf(" ");
+        
+        if (pos == -1)
+        {
+            System.out.println("Fehler: kein Leerzeichen gefunden!");
+        }
+        
+        return modell.substring(0, pos);
+    }
+    
+    public String getModellNummer()
+    {
+        int pos;
+        
+        pos = modell.indexOf(" ");
+        
+        if (pos == -1)
+        {
+            System.out.println("Fehler: kein Leerzeichen gefunden!");
+        }
+        
+        return modell.substring(pos + 1);
+    }
 }
