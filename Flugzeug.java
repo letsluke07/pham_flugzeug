@@ -84,6 +84,7 @@ public class Flugzeug
         if (pos == -1)
         {
             System.out.println("Fehler: kein Leerzeichen gefunden!");
+            return "";
         }
         
         return modell.substring(0, pos);
@@ -98,6 +99,7 @@ public class Flugzeug
         if (pos == -1)
         {
             System.out.println("Fehler: kein Leerzeichen gefunden!");
+            return "";
         }
         
         return modell.substring(pos + 1);

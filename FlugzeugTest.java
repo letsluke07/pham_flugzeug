@@ -64,4 +64,49 @@ public class FlugzeugTest
         // Fehler
         embraer.getModellNummer();
     }
+    
+    @Test
+    public void testen()
+    {
+        Flugzeug a, b, c, d, e;
+
+        c = new Flugzeug("A320", 180, false);
+        b = new Flugzeug("B737", 189, false);
+        a = c;
+        a.setSitzplaetze(186);
+        d = new Flugzeug("A350", 325, true);
+        e = b;
+
+        c = d;
+        c.setSitzplaetze(330);
+        b.setLangstrecke(true);
+        e.setModell("E190");
+
+        d = a;
+        d.setModell("A321");
+        d.setLangstrecke(true);
+        a = new Flugzeug("ATR 72", 72, false);
+        a.setSitzplaetze(70);
+
+        b = c;
+        b.setModell("B787");
+        e.setSitzplaetze(195);
+        c.setLangstrecke(false);
+
+        d = e;
+        d.setSitzplaetze(200);
+        e = new Flugzeug("A330", 280, true);
+        e.setModell("B777");
+
+        System.out.println(a);
+        a.printFlugzeug();
+        System.out.println(b);
+        b.printFlugzeug();
+        System.out.println(c);
+        c.printFlugzeug();
+        System.out.println(d);
+        d.printFlugzeug();
+        System.out.println(e);
+        e.printFlugzeug();
+    }
 }
